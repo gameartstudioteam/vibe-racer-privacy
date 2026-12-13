@@ -1,6 +1,6 @@
 # Privacy Policy for Vibe Racer
 
-Effective date: November 9, 2026  
+Effective date: December 13, 2026  
 Developer: GameArtForKids ("we", "us")  
 Contact: thezzxc@gmail.com  
 App: Vibe Racer (Android package `com.GameArtForKids.VibeRacer`)  
@@ -40,7 +40,7 @@ We do not sell personal information. Data goes to our service providers Google (
 - Advertising ID: reset or delete it, or opt out of ad personalisation, in Android Settings > Google > Ads.
 - Consent: use the PRIVACY option in the game's Settings where it is offered. It also controls analytics and Tenjin.
 - Notifications: change them in Android system settings.
-- Deletion: uninstall the game to delete the local save. To ask us to delete data we may hold, write to thezzxc@gmail.com. Data held by Google, Unity and Tenjin is managed through their own tools; we can ask them to delete data linked to your device on request.
+- Deletion: in the game's Settings, tap DELETE MY DATA twice. The game erases its local save and settings, asks Firebase Analytics to reset the analytics data linked to this installation (its app instance ID), and closes; the next launch starts like a new install. Purchases that you keep (for example NO ADS) belong to your Google Play account and are restored automatically. Uninstalling the game also deletes the local save. To ask us to delete data we may hold, write to thezzxc@gmail.com. Data held by Google, Unity and Tenjin is managed through their own tools; we can ask them to delete data linked to your device on request.
 
 ## 6. Children
 
