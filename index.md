@@ -1,8 +1,11 @@
 # Privacy Policy for Vibe Racer
 
+> **This page has moved to [https://gameartstudioteam.pp.ua/privacy/viberacer/](https://gameartstudioteam.pp.ua/privacy/viberacer/).** The text below is a copy of the current version.
+
 Effective date: December 13, 2026  
-Developer: GameArtForKids ("we", "us")  
-Contact: thezzxc@gmail.com  
+Developer: GameArtStudioTeam ("we", "us")  
+Contact: support@gameartstudioteam.pp.ua  
+Website: https://gameartstudioteam.pp.ua  
 App: Vibe Racer (Android package `com.GameArtForKids.VibeRacer`)  
 
 This policy explains what information Vibe Racer ("the game") uses. The game has no account system and no server of our own. It does not ask for your name, e-mail, phone number or precise location.
@@ -40,11 +43,11 @@ We do not sell personal information. Data goes to our service providers Google (
 - Advertising ID: reset or delete it, or opt out of ad personalisation, in Android Settings > Google > Ads.
 - Consent: use the PRIVACY option in the game's Settings where it is offered. It also controls analytics and Tenjin.
 - Notifications: change them in Android system settings.
-- Deletion: in the game's Settings, tap DELETE MY DATA twice. The game erases its local save and settings, asks Firebase Analytics to reset the analytics data linked to this installation (its app instance ID), and closes; the next launch starts like a new install. Purchases that you keep (for example NO ADS) belong to your Google Play account and are restored automatically. Uninstalling the game also deletes the local save. To ask us to delete data we may hold, write to thezzxc@gmail.com. Data held by Google, Unity and Tenjin is managed through their own tools; we can ask them to delete data linked to your device on request.
+- Deletion: in the game's Settings, tap DELETE MY DATA twice. The game erases its local save and settings, asks Firebase Analytics to reset the analytics data linked to this installation (its app instance ID), and closes; the next launch starts like a new install. Purchases that you keep (for example NO ADS) belong to your Google Play account and are restored automatically. Uninstalling the game also deletes the local save. To ask us to delete data we may hold, write to support@gameartstudioteam.pp.ua (see https://gameartstudioteam.pp.ua/delete-data/). Data held by Google, Unity and Tenjin is managed through their own tools; we can ask them to delete data linked to your device on request.
 
 ## 6. Children
 
-The game is intended for a general audience aged 13 and over and is not directed to children under 13 (or the higher age set by the law of your country, for example 16 in parts of the EEA). We do not knowingly collect data from children. If you believe a child has provided data, write to thezzxc@gmail.com.
+The game is intended for a general audience aged 13 and over and is not directed to children under 13 (or the higher age set by the law of your country, for example 16 in parts of the EEA). We do not knowingly collect data from children. If you believe a child has provided data, write to support@gameartstudioteam.pp.ua.
 
 ## 7. Security and retention
 
@@ -56,6 +59,6 @@ We may update this policy. The effective date above changes when we do.
 
 ## 9. Contact
 
-GameArtForKids, thezzxc@gmail.com
+GameArtStudioTeam, support@gameartstudioteam.pp.ua, https://gameartstudioteam.pp.ua
 
 Third-party policies: Google https://policies.google.com/privacy ; Firebase https://firebase.google.com/support/privacy ; Unity https://unity.com/legal/privacy-policy ; Tenjin https://tenjin.com/privacy/

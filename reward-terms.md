@@ -1,8 +1,10 @@
 # Vibe Racer - Pre-registration reward terms
 
+> **This page has moved to [https://gameartstudioteam.pp.ua/reward-terms/](https://gameartstudioteam.pp.ua/reward-terms/).** The text below is a copy of the current version.
+
 Effective date: 18 October 2026
 
-Developer: GameArtForKids. Contact: thezzxc@gmail.com
+Developer: GameArtStudioTeam. Contact: support@gameartstudioteam.pp.ua
 
 ## What you get
 
@@ -21,11 +23,11 @@ Players who pre-register for Vibe Racer on Google Play receive the "Pre-Registra
 
 ## Privacy
 
-How the game handles data is described in the privacy policy: https://gameartstudioteam.github.io/vibe-racer-privacy/
+How the game handles data is described in the privacy policy: https://gameartstudioteam.pp.ua/privacy/viberacer/
 
 ## Questions
 
-Write to thezzxc@gmail.com.
+Write to support@gameartstudioteam.pp.ua.
 
 ---
 
@@ -42,4 +44,4 @@ Write to thezzxc@gmail.com.
 7. Бонус доступен в странах и регионах, где предлагается предварительная регистрация.
 8. Мы можем изменить или отменить бонус, если этого требует закон или правила Google Play.
 
-Вопросы: thezzxc@gmail.com
+Вопросы: support@gameartstudioteam.pp.ua
